@@ -34,7 +34,7 @@ importers:
         version: 5.16.1(supports-color@7.2.0)
       semver:
         specifier: ^7.8.5
-        version: 7.8.5
+        version: 7.8.6
       srvx:
         specifier: ^1.0.6
         version: 1.0.6
@@ -1045,8 +1045,8 @@ packages:
   safer-buffer@2.1.2:
     resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
 
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -1938,7 +1938,7 @@ snapshots:
 
   make-dir@4.0.0:
     dependencies:
-      semver: 7.8.5
+      semver: 7.8.6
 
   minimist@1.2.8: {}
 
@@ -2066,7 +2066,7 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  semver@7.8.5: {}
+  semver@7.8.6: {}
 
   siginfo@2.0.0: {}
 
@@ -2269,7 +2269,7 @@ snapshots:
   zigbee-herdsman-converters@26.125.0(supports-color@7.2.0):
     dependencies:
       iconv-lite: 0.7.3
-      semver: 7.8.5
+      semver: 7.8.6
       zigbee-herdsman: 11.2.0(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
